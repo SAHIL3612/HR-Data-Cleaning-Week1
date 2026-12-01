@@ -1,0 +1,168 @@
+{
+  "raw": {
+    "raw_row_count": 128,
+    "raw_column_count": 12,
+    "raw_columns": [
+      "emp_id",
+      "age_yrs",
+      "gender",
+      "dept_name",
+      "job_role",
+      "annual_salary",
+      "joining_date",
+      "perf_rating",
+      "experience_yrs",
+      "attendance_pct",
+      "attrition_status",
+      "temp_audit_note"
+    ],
+    "raw_null_counts": {
+      "emp_id": 0,
+      "age_yrs": 5,
+      "gender": 6,
+      "dept_name": 0,
+      "job_role": 0,
+      "annual_salary": 6,
+      "joining_date": 0,
+      "perf_rating": 5,
+      "experience_yrs": 0,
+      "attendance_pct": 4,
+      "attrition_status": 0,
+      "temp_audit_note": 22
+    },
+    "raw_total_nulls": 48
+  },
+  "validation": {
+    "remaining_nulls_total": 0,
+    "unique_employee_ids": 120,
+    "total_clean_rows": 120,
+    "all_ids_unique": true,
+    "age_min": 23,
+    "age_max": 49,
+    "age_valid_18_70": true,
+    "salary_min": 49000,
+    "salary_max": 122000,
+    "salary_positive": true,
+    "perf_min": 1,
+    "perf_max": 5,
+    "perf_valid_1_5": true,
+    "att_min": 76.7,
+    "att_max": 99.3,
+    "att_valid_0_100": true,
+    "exp_min": 1,
+    "exp_max": 18,
+    "exp_consistent_with_age": true,
+    "all_dates_valid": true,
+    "date_min": "2016-04-15",
+    "date_max": "2025-11-19",
+    "departments_standardized": [
+      "Finance",
+      "Human Resources",
+      "IT",
+      "Marketing",
+      "Operations",
+      "Sales"
+    ],
+    "genders_standardized": [
+      "Female",
+      "Male",
+      "Not Disclosed",
+      "Other"
+    ],
+    "attrition_standardized": [
+      "No",
+      "Yes"
+    ],
+    "role_dept_consistent": true,
+    "duplicates_removed": 8,
+    "role_dept_mismatches_fixed": 0,
+    "imputation_values": {
+      "median_age": 36,
+      "median_experience": 10,
+      "overall_median_salary": 72000.0,
+      "median_perf_rating": 3,
+      "mean_attendance": 89.0,
+      "gender_fallback": "Not Disclosed",
+      "gender_observed_mode": "Female"
+    },
+    "department_breakdown": [
+      {
+        "Department": "Finance",
+        "count": 20,
+        "avg_sal": 80350.0,
+        "avg_att": 90.245,
+        "attr_cnt": 3
+      },
+      {
+        "Department": "Human Resources",
+        "count": 20,
+        "avg_sal": 74450.0,
+        "avg_att": 91.075,
+        "attr_cnt": 7
+      },
+      {
+        "Department": "IT",
+        "count": 20,
+        "avg_sal": 80250.0,
+        "avg_att": 87.32000000000001,
+        "attr_cnt": 3
+      },
+      {
+        "Department": "Marketing",
+        "count": 20,
+        "avg_sal": 74300.0,
+        "avg_att": 87.845,
+        "attr_cnt": 7
+      },
+      {
+        "Department": "Operations",
+        "count": 20,
+        "avg_sal": 73550.0,
+        "avg_att": 89.64500000000001,
+        "attr_cnt": 5
+      },
+      {
+        "Department": "Sales",
+        "count": 20,
+        "avg_sal": 74350.0,
+        "avg_att": 87.6,
+        "attr_cnt": 2
+      }
+    ],
+    "summary_metrics": {
+      "Total Clean Employee Records": 120,
+      "Unique Employee IDs": 120,
+      "Remaining Missing Values": 0,
+      "Average Age (Years)": 36.52,
+      "Min / Max Age": "23 / 49",
+      "Average Salary (USD)": 76208.33,
+      "Median Salary (USD)": 71500.0,
+      "Min / Max Salary (USD)": "$49,000 / $122,000",
+      "Average Experience (Years)": 9.41,
+      "Average Attendance (%)": 88.95,
+      "Average Performance Rating": 3.38,
+      "Attrition Rate (%)": 22.5
+    }
+  },
+  "injected_issues": {
+    "missing_age": 4,
+    "missing_gender": 4,
+    "missing_salary": 5,
+    "missing_perf_rating": 5,
+    "missing_attendance": 4,
+    "invalid_age": 2,
+    "invalid_salary": 2,
+    "invalid_perf_rating": 2,
+    "invalid_attendance": 2,
+    "invalid_experience": 2,
+    "non_standard_dept": 40,
+    "non_standard_gender": 30,
+    "non_standard_attrition": 24,
+    "non_standard_role": 7,
+    "text_formatted_salary": 18,
+    "text_formatted_attendance": 16,
+    "mixed_date_format": 43,
+    "whitespace_emp_id": 5,
+    "duplicate_rows": 8
+  }
+}
